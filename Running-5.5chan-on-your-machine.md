@@ -12,12 +12,16 @@ Also you need to add them to your environment variables, if you don't have any a
 
 To set your environment variables for the libraries that have been downloaded, open the Control Panel -> User Accounts -> User Accounts -> Change my environment variables. 
 
-Then edit the path variable, and add the path for each libraries executables, make a new entry for each different one. ie:
+Then edit the path variable, and add the path for each libraries executables, make a new entry for each different path. ie:
 
 ![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(14).png)
 ![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(15).png)
 
+# Step 1: Setup Mongodb
 
+Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. You can make a new folder somewhere and copy the path to it, or you could use the cmd and run this command:
+
+`mkdir folderName`
 
 
 
