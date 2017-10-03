@@ -1,4 +1,4 @@
-###  Step 0: Development tools installation
+# Step 0: Development tools installation
 
 To run the server as localhost on your computer, you need some libraries installed. These libraries are:
 
@@ -16,6 +16,8 @@ Then edit the path variable, and add the path for each libraries executables, ma
 
 ![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(14).png)
 ![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(15).png)
+
+
 
 
 
