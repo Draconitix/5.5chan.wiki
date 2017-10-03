@@ -25,7 +25,7 @@ Before you can run the server, you need to setup [Mongodb](https://fastdl.mongod
 
 if you want to navigate to a certain path(folder) before hand or navigate into a newly created folder, use this command in the cmd/shell:
 
-'cd path/to/folder'
+`cd path/to/folder`
 
 Also, remember that the shell/cmd will display what directory you are in:
 
