@@ -29,7 +29,7 @@ if you want to navigate to a certain path(folder) before hand or navigate into a
 
 Also, remember that the shell/cmd will display what directory you are in:
 
-
+![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(16).png)
 
 
 
