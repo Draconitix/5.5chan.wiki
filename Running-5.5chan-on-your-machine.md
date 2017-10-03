@@ -16,8 +16,8 @@ To set your environment variables for the libraries that have been downloaded, o
 
 Then edit the path variable, and add the path for each libraries executables, make a new entry for each different path. ie:
 
-![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(14).png)
-![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(15).png)
+![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/envVarWin.png)
+![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/dirEnv.png)
 
 # Step 1: Setup Mongodb
 
@@ -35,11 +35,13 @@ if you want to navigate to a certain path(folder) before hand or navigate into a
 
 Also, remember that the shell/cmd will display what directory you are in:
 
-![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(16).png)
+![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/cmdDir.png)
 
-Once you have created the directory that will store the data from Mongodb
+### Creating configuration file for Mongodb
 
+Once you have created the directory that will store the data from Mongodb, open up **File Explorer**. Then navigate to the directory which you have created and make a new text file.
 
+![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/txtDoc.png)
 
   
 
