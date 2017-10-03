@@ -1,2 +1,2 @@
 Welcome to the 5.5chan wiki!
-This is literally the dumbest thing to need a wiki for just be social
+The purpose of this project is to create a discord-like service for us to use to communicate. Clay will be doing CSS and designing the pages, Austin will be the backend, David will be frontend, and Gonzo will be working in all areas where needed. The end result will be a working internet service with features like embedding youtube videos into the page when requested and possibly other cool and useful features.
