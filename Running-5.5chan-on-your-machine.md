@@ -12,7 +12,7 @@ Also you need to add them to your environment variables, if you don't have any a
 
 To set your environment variables for the libraries that have been downloaded, open: 
 
-**Control Panel -> User Accounts -> User Accounts -> Change my environment variables. **
+**Control Panel -> User Accounts -> User Accounts -> Change my environment variables.**
 
 Then edit the path variable, and add the path for each libraries executables, make a new entry for each different path. ie:
 
