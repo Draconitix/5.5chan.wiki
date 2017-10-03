@@ -19,7 +19,11 @@ Then edit the path variable, and add the path for each libraries executables, ma
 
 # Step 1: Setup Mongodb
 
-Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. You can make a new folder somewhere and copy the path to it, or you could use the cmd/shell and run this command:
+Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. 
+
+### Making directory for Mongodb Database(s)
+
+You can make a new folder somewhere and copy the path to it, or you could use the cmd/shell and run this command:
 
 `mkdir folderName`
 
@@ -30,6 +34,8 @@ if you want to navigate to a certain path(folder) before hand or navigate into a
 Also, remember that the shell/cmd will display what directory you are in:
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(16).png)
+
+Once you have created the directory that will store the data from Mongodb
 
 
 
