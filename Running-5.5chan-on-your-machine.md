@@ -8,7 +8,14 @@ To run the server as localhost on your computer, you need some libraries install
 4. [Redis](https://github.com/ServiceStack/redis-windows/blob/master/downloads/redis-latest.zip), a temporary cache for sessions and temporary data. This makes things faster for the client.
 5. [Github Shell](https://git-scm.com/download/win), a shell used to access and manipulate remote repositories(like ours).
 
-Also you need to add them to your environment variables, if you don't have any administrator privileges. To set your environment variables for the libraries that have been downloaded, open the Control Panel -> User Accounts -> User Accounts -> Change my environment variables. 
+Also you need to add them to your environment variables, if you don't have any administrator privileges. 
+
+To set your environment variables for the libraries that have been downloaded, open the Control Panel -> User Accounts -> User Accounts -> Change my environment variables. 
+
+Then edit the path variable, and add the path for each libraries executables, make a new entry for each different one. ie:
+
+![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(14).png)
+![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/imgs/Screenshot%20(15).png)
 
 
 
