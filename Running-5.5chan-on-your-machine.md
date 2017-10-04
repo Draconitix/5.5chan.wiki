@@ -1,3 +1,7 @@
+# Intro
+
+This is a tutorial for users who want to run 5.5chan on their local machine. This is essential if you are a contributor and are helping develop the server. Below is a comprehensive tutorial on how to run the server, install the developer tools needed to run the server, and also setup the database service and environment for the server to be able to run.
+
 # Step 0: Development tools installation
 
 To run the server as localhost on your computer, you need some libraries installed. These libraries are:
