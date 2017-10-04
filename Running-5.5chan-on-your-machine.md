@@ -62,12 +62,16 @@ Open the text file in **Notepad** and save it as mongodb.conf.  Then you can sta
 
 Most likely you won't have admin privileges, so the _dbPath_ would be the path to the directory you made for the Mongodb database(s).
 
-# Step 1: Setting up server
+# Step 1: Setting up the server
 
 ### Cloning server from repository
 
 To get the files for the server, we need to clone them from the repository. To do this, we must use the git shell. Open the **Git Bash**. Make sure you are in the directory you want to be in before you clone the repository(example):
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/cmdDir.png)
+
+To clone the repository(server) type in this command in the git shell:
+
+`git clone https://github.com/Draconitix/5.5chan.git`
 
 Before we can run the server, we need to make the environment for it. Essentially you are making a _.env_ file in your cloned repository
