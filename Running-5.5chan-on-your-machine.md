@@ -66,7 +66,7 @@ Most likely you won't have admin privileges, so the _dbPath_ would be the path t
 
 ### Cloning server from repository
 
-To get the files for the server, we need to clone them from the repository. To do this, we must use the git shell. Open the **Git Bash**. Make sure you are in the directory you want to be in before you clone the repository(example):
+To get the files for the server, we need to clone the files from the repository. To do this, we must use the git shell. Open the **Git Bash**. Make sure you are in the directory you want to be in before you clone the repository(example):
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/cmdDir.png)
 
