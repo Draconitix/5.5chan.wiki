@@ -1,4 +1,4 @@
-## What is this?
+# What is this?
 
 This is a tutorial for users who want to run 5.5chan on their local machine. This is essential if you are a contributor and are helping to develop the server. Below is a comprehensive tutorial on how to run the server, install the developer tools needed to run the server, and also setup the database service and environment for the server to be able to run.
 
@@ -62,3 +62,14 @@ Open the text file in **Notepad** and save it as mongodb.conf.  Then you can sta
 
 Most likely you won't have admin privileges, so the _dbPath_ would be the path to the directory you made for the Mongodb database(s).
 
+# Step 1: Setting up server
+
+### Cloning server from repository
+
+To get the files for the server, we need to clone them from the repository. To do this, we must use the git shell.
+
+Make sure you are in the directory you want to be in before you clone the repository(example):
+
+
+
+Before we can run the server, we need to make the environment for it. Essentially you are making a _.env_ file in your cloned repository
