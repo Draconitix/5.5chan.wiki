@@ -43,7 +43,7 @@ Once you have created the directory that will store the data from Mongodb, open 
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/txtDoc.png)
 
-Open the text file in **Notepad** and save it as mongodb.conf. Then you can start editing the config properties for Mongodb. The code for the config file should look like so:
+Open the text file in **Notepad** and save it as mongodb.conf.  Then you can start editing the config properties for Mongodb. The code for the config file should look like so:
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/mongodConf.png)
 
