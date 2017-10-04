@@ -25,7 +25,7 @@ Then edit the path variable, and add the path for each libraries executables, ma
 ![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/envVarWin.png)
 ![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/dirEnv.png)
 
-# Step 1: Setup Mongodb
+# Step 0.5: Setup Mongodb
 
 Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. 
 
