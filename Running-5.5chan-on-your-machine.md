@@ -79,15 +79,15 @@ To clone the repository(server) type in this command in the git shell:
 Before we can run the server, we need to make the environment for it. Essentially you are making a _.env_ file in your cloned repository. The server uses 6 different variables from the environment:
 
 `DB_URI = mongodb://localhost:27017/dbName
-
+\\
 SESSION_KEY = 3ncrypt3dk3y
-
+\\
 REDIS_HOST = 127.0.0.1
-
+\\
 REDIS_PORT = 6379
-
+\\
 COOKIE_MAXAGE = 259200000
-
+\\
 SECRET_KEY = 99AA22FE33RG43`
 
 
