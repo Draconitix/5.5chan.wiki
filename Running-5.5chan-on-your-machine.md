@@ -6,6 +6,8 @@ This is a tutorial for users who want to run 5.5chan on their local machine. Thi
 
 # Step 0: Development tools installation
 
+### Libraries installation
+
 To run the server as localhost on your computer, you need some libraries installed. These libraries are:
 
 1. [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), a database service that is noSQL.
@@ -14,7 +16,11 @@ To run the server as localhost on your computer, you need some libraries install
 4. [Redis](https://github.com/ServiceStack/redis-windows/blob/master/downloads/redis-latest.zip), a temporary cache for sessions and temporary data. This makes things faster for the client.
 5. [Github Shell](https://git-scm.com/download/win), a shell used to access and manipulate remote repositories(like ours).
 
-Also you need to add them to your environment variables, if you don't have any administrator privileges. 
+After downloading all of the zip files, extract them to there own folder. Then put these folders in a memorable location on your computer. 
+
+### Environment Variables
+
+After installing the libraries, you need to add them to your environment variables, if you don't have any administrator privileges. 
 
 To set your environment variables for the libraries that have been downloaded, open: 
 
