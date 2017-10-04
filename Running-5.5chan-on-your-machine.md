@@ -47,5 +47,5 @@ Open the text file in **Notepad** and save it as mongodb.conf. Then you can star
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/mongodConf.png)
 
-
+Most likely you won't have admin privileges, so the _dbPath_ would be the path to the directory made for the Mongodb database(s).
 
