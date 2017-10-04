@@ -15,6 +15,7 @@ To run the server as localhost on your computer, you need some libraries install
 3. NPM(Node Package Manager), a package manager that installs dependencies for the server. *** NPM comes with the node.js installation. ***
 4. [Redis](https://github.com/ServiceStack/redis-windows/blob/master/downloads/redis-latest.zip), a temporary cache for sessions and temporary data. This makes things faster for the client.
 5. [Github Shell](https://git-scm.com/download/win), a shell used to access and manipulate remote repositories(like ours).
+6. [Console 2](https://github.com/Draconitix/5.5chan/tree/master/wikiDist/pg_Running-5.5chan-on-your-machine/Console-1.5.zip), a command prompt alternative that lets you have tabs, so you don't have 5 cmd windows open at once.
 
 After downloading all of the zip files, extract them to there own folder. Then put these folders in a memorable location on your computer. 
 
@@ -59,5 +60,5 @@ Open the text file in **Notepad** and save it as mongodb.conf.  Then you can sta
 
 ![](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/mongodConf.png)
 
-Most likely you won't have admin privileges, so the _dbPath_ would be the path to the directory made for the Mongodb database(s).
+Most likely you won't have admin privileges, so the _dbPath_ would be the path to the directory you made for the Mongodb database(s).
 
