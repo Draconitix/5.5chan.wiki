@@ -74,4 +74,6 @@ To clone the repository(server) type in this command in the git shell:
 
 `git clone https://github.com/Draconitix/5.5chan.git`
 
+### Creating server environment
+
 Before we can run the server, we need to make the environment for it. Essentially you are making a _.env_ file in your cloned repository
