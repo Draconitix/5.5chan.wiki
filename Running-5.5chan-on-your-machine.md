@@ -2,7 +2,9 @@
 
 This is a tutorial for users who want to run 5.5chan on their local machine. This is essential if you are a contributor and are helping to develop the server. Below is a comprehensive tutorial on how to clone the server, install the developer tools needed for the server, and also setup the database service and environment for the server to use.
 
+### Note!!!
 
+When I write something such as _folderName_ or _dbName_, please dont literally use that, replace it with the folder/database-name you will use. 
 
 # Step 0: Development tools installation
 
