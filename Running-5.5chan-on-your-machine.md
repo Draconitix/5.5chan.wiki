@@ -10,7 +10,15 @@ To install all of the developer tools for our server, make a folder in which you
 
 `fileName.bat`
 
-In *Windows Explorer* copy the path to the folder which you just created. 
+In *Windows Explorer* copy the path to the folder which you just created. Run the bat file, and paste the path in the cmd shell and press enter. Then confirm the directory is the directory you want to use.
+
+```bash
+What directory would you like to store the libraries in(Do not put slash at end)?
+C:/Users/Username/webDevDocs/libraries/
+
+Are you sure C:/Users/Username/webDevDocs/libraries/ is the directory you want to store the libraries in? Type yes or no.
+yes
+```
 
 # Step 0.5: Setup Mongodb
 
