@@ -32,7 +32,7 @@ After creating your main module you have to link it with your HTML document. Her
 <html ng-app="myAppName">
 
   <head>
-    <script data-require="angularjs@1.6.4" data-semver="1.6.4" src="https://code.angularjs.org/1.6.4/angular.min.js"></script>
+    <script src="https://code.angularjs.org/1.6.4/angular.min.js"></script>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js"></script>
   </head>
