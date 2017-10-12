@@ -16,6 +16,7 @@ A controller is a function which can use factories, services, and directives. It
 
 $scope.books = ['book1', 'book2', 'book3'];
 
-}]);```
+}]);
+```
 
 https://embed.plnkr.co/q0RF5rCNzSx529RZqyfv/
