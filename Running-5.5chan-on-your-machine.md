@@ -31,6 +31,8 @@ v8.6.0
 C:\Users\ThatOneGuy>|
 ```
 
+Now all of the libraries are installed.
+
 # Step 0.5: Setup Mongodb
 
 Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. 
@@ -77,16 +79,18 @@ To clone the repository(server) type in this command in the git shell:
 
 Before we can run the server, we need to make the environment for it. Essentially you are making a _.env_ file in your cloned repository. The server uses 6 different variables from the environment:
 
-`DB_URI = mongodb://localhost:27017/dbName`
+```environment
+DB_URI = mongodb://localhost:27017/dbName
 
-`SESSION_KEY = 3ncrypt3dk3y`
+SESSION_KEY = 3ncrypt3dk3y
 
-`REDIS_HOST = 127.0.0.1`
+REDIS_HOST = 127.0.0.1
 
-`REDIS_PORT = 6379`
+REDIS_PORT = 6379
 
-`COOKIE_MAXAGE = 259200000`
+COOKIE_MAXAGE = 259200000
 
-`SECRET_KEY = 99AA22FE33RG43`
+SECRET_KEY = 99AA22FE33RG43
+```
 
 
