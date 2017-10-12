@@ -20,6 +20,17 @@ Are you sure C:/Users/Username/webDevDocs/libraries/ is the directory you want t
 yes
 ```
 
+Then, the bat file will install the libraries needed for the server, and add them to your path. This allows you to access the cmd window and use the libraries:
+
+```bash
+Microsoft Windows [Version 10.0.15063]
+(c) 2017 Microsoft Corporation. All rights reserved.
+
+C:\Users\ThatOneGuy>node -v
+v8.6.0
+C:\Users\ThatOneGuy>|
+```
+
 # Step 0.5: Setup Mongodb
 
 Before you can run the server, you need to setup [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), and make a directory for the data stored by it. Also you have to make a config file to tell Mongodb where that directory is located, whether or not to use db auth, etc. 
