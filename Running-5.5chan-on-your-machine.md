@@ -1,5 +1,3 @@
-# What is this?
-
 This is a tutorial for users who want to run 5.5chan on their local machine. This is essential if you are a contributor and are helping to develop the server. Below is a comprehensive tutorial on how to clone the server, install the developer tools needed for the server, and also setup the database service and environment for the server to use.
 
 ### Note!!!
@@ -8,31 +6,11 @@ When I write something such as _folderName_ or _dbName_, please dont literally u
 
 # Step 0: Development tools installation
 
-### Libraries installation
+To install all of the developer tools for our server, make a folder in which you want the libraries to be installed. Then copy the code for the bat file in the repository. Open a code editor, or notepad. Paste the code and save it as:
 
-To run the server as localhost on your computer, you need some libraries installed. These libraries are:
+`fileName.bat`
 
-1. [Mongodb](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.5.zip), a database service that is noSQL.
-2. [Node.js](https://nodejs.org/dist/v6.11.3/node-v6.11.3-win-x86.zip), the runtime used to run the server.
-3. NPM(Node Package Manager), a package manager that installs dependencies for the server. *** NPM comes with the node.js installation. ***
-4. [Redis](https://github.com/ServiceStack/redis-windows/blob/master/downloads/redis-latest.zip), a temporary cache for sessions and temporary data. This makes things faster for the client.
-5. [Github Shell](https://git-scm.com/download/win), a shell used to access and manipulate remote repositories(like ours).
-6. [Console 2](https://github.com/Draconitix/5.5chan/tree/master/wikiDist/pg_Running-5.5chan-on-your-machine/Console-1.5.zip), a command prompt alternative that lets you have tabs, so you don't have 5 cmd windows open at once.
-
-After downloading all of the zip files, extract them to there own folder. Then put these folders in a memorable location on your computer. 
-
-### Environment Variables
-
-After installing the libraries, you need to add them to your environment variables, if you don't have any administrator privileges. 
-
-To set your environment variables for the libraries that have been downloaded, open: 
-
-**Control Panel -> User Accounts -> User Accounts -> Change my environment variables.**
-
-Then edit the path variable, and add the path for each libraries executables, make a new entry for each different path. ie:
-
-![Changing of environment vars](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/envVarWin.png)
-![Folder with path](https://github.com/Draconitix/5.5chan/blob/master/wikiDist/pg_Running-5.5chan-on-your-machine/dirEnv.png)
+In *Windows Explorer* copy the path to the folder which you just created. 
 
 # Step 0.5: Setup Mongodb
 
