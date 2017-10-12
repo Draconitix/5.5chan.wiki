@@ -12,7 +12,8 @@ _'ngResource'_ is a dependency that is being injected into the module.
 
 A controller is a function which can use factories, services, and directives. It is a like a complex function. Here is what the basic code for controllers look like:
 
-```app.controller('controllerName', ['$scope', function($scope){
+```
+app.controller('controllerName', ['$scope', function($scope){
 
 $scope.books = ['book1', 'book2', 'book3'];
 
