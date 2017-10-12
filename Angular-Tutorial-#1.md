@@ -4,7 +4,9 @@ This tutorial will teach you about how to setup a basic module in Angular.js. Th
 
 The module is what all controllers, factories, services, and directives are attached to. The module code looks like this:
 
-`var app = angular.module('myAppName', ['ngResource']);`
+```javascript
+var app = angular.module('myAppName', ['ngResource']);
+```
 
 _'ngResource'_ is a dependency that is being injected into the module.  
 
