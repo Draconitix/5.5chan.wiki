@@ -38,7 +38,7 @@ After creating your main module you have to link it with your HTML document. Her
   </head>
   <!-- Attaching controller to body with ng-controller attribute -->
   <body ng-controller="controllerName">
-    <!-- Using {{ book.name }} appends the data into the DOM -->
+    <!-- Using {{ book }} appends the data into the DOM(Specifically in the repeating li element) -->
     <!-- The attribute ng-repeat repeats elements in the DOM for each index in per say a array -->
     <ul><li ng-repeat="book in books">{{ book }}</li></ul>
   </body>
